@@ -8,7 +8,6 @@ $ rm -rf ~/catkin_ws
 ### INSTALAR ANTES
 ```shell
 $ sudo apt-get  install libgeographic-dev
-$ sudo sudapt-get  install libgeographic-dev
 $ git clone https://github.com/catkin/catkin_tools.git
 $ cd catkin_tools/
 $ pip install -r requirements.txt --upgrade
