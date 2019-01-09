@@ -12,7 +12,7 @@
 
 `$ wstool update`
 
-# Adicionar os pacotes rotors_simulator +  mav_comm
+### Adicionar os pacotes rotors_simulator +  mav_comm
 `$ cd ~/catkin_ws/src`
 
 `$ git clone -b master https://github.com/ethz-asl/glog_catkin.git`
