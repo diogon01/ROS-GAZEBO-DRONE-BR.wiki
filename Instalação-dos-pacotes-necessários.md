@@ -55,11 +55,13 @@
 `$ sudo apt-get update`
 
 `$ sudo apt-get install ros-kinetic-desktop-full ros-kinetic-joy ros-kinetic-octomap-ros ros-kinetic-mavlink python-wstool python-catkin-tools protobuf-compiler libgoogle-glog-dev ros-kinetic-control-toolbox`
+
 `$ sudo rosdep init`
 
 `$ rosdep update`
 
 `$ source /opt/ros/kinetic/setup.bash`
+
 -------------- INICIALIZANDO WORKSPACE -----------------
 $ mkdir -p ~/catkin_ws/src
 $ cd ~/catkin_ws/src
