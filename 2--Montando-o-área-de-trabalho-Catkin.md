@@ -36,20 +36,23 @@
 ---------------------------------------------
 
 YOU GO TO THIS DIR IF HIL_INTERFACE FAIL
-cd ~/catkin_ws/src/rotors_simulator/rotors_hil_interface/include/rotors_hil_interface
-gedit hil_interface.h
-  Just after
+
+Just after
+```C++
   #include <mav_msgs/Actuators.h>
   #include <mav_msgs/default_topics.h>
   #include <mavros_msgs/HilControls.h>
   #include <mavros_msgs/mavlink_convert.h>
-
+```
   PASTE
+```C++
   #ifndef MAVLINK_H
    typedef mavlink::mavlink_message_t mavlink_message_t;
    #include <mavlink/v2.0/common/mavlink.h>
   #endif
+```
 MIGHT BUILD NOW
 IF WORKS:
 $ echo "source ~/catkin_ws/devel/setup.bash" >> ~/.bashrc
 $ source ~/.bashrc
+
