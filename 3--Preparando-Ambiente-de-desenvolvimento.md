@@ -1,4 +1,4 @@
-A página IDEs no ROS.org[[1]](http://wiki.ros.org/IDEs) descreve a maioria das opções não-Emacs / vi. No laboratorio temos usado dois o Roboware[[2]](http://wiki.ros.org/IDEs#RoboWare_Studio) e o QtCreator[[3]](http://wiki.ros.org/IDEs#QtCreator)
+A página IDEs no ROS.org[[1]](http://wiki.ros.org/IDEs) descreve a maioria das opções não-Emacs / vi. No laboratorio temos usado duas ate o momento: o Roboware[[2]](http://wiki.ros.org/IDEs#RoboWare_Studio) e o QtCreator[[3]](http://wiki.ros.org/IDEs#QtCreator)
 
 ### Configuarando o QtCreator
 ```shell
