@@ -3,6 +3,8 @@ A página IDEs no ROS.org[[1]](http://wiki.ros.org/IDEs) descreve a maioria das 
 ### Configuarando o QtCreator
 ```shell
 $ sudo apt-get install qtcreator
+$ sudo chown -R $USER:$USER home/vant3d/.config/QtProject/qtcreator/profiles.xml
+$ sudo chown -R $USER:$USER home/vant3d/.config/QtProject/
 ```
 
 ### Referencias
